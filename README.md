@@ -54,3 +54,11 @@ Avant de remplacer le fichier HTML, exporter une sauvegarde JSON. Fermer l’app
 Dans **Personnalisation → Logo de l’entreprise**, choisir un PNG, JPEG ou WebP (5 Mo maximum), vérifier l’aperçu puis enregistrer. Le logo peut être remplacé ou supprimé ; aucun logo personnel n’est intégré aux fichiers distribués.
 
 Pour les nouveaux imports fournisseurs, le document source est affiché et les champs sont modifiables avant classement. Les CMR et attestations ne sont pas additionnés au BL détaillé. Selon le format, sélectionner la catégorie du fournisseur et distinguer les cartons des unités de marchandise. Un éventuel écart d’arrondi de 0,01 kg est signalé ; les poids des lignes restent la base du stock.
+
+## Mise à jour 1.2.0 — Stock et semaines
+
+- Vider complètement le stock avec sauvegarde préalable, en conservant les BL existants. Seules les quantités ajoutées après la remise à zéro sont ensuite déduites.
+- Carnet clients permanent : saisir un nom connu rappelle son adresse, sans reprendre les anciennes commandes. Les anciennes fiches et archives alimentent le carnet, inclus dans les sauvegardes JSON.
+- Nouvelle semaine avec ou sans report du stock, sans report par défaut, même après plusieurs semaines d’absence. La date en haut ouvre le même choix.
+
+Avant la mise à jour, exporter une sauvegarde JSON puis remplacer le HTML au même emplacement et le rouvrir dans le même navigateur. Restaurer le JSON si nécessaire.
