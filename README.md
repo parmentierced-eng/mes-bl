@@ -62,3 +62,13 @@ Pour les nouveaux imports fournisseurs, le document source est affiché et les c
 - Nouvelle semaine avec ou sans report du stock, sans report par défaut, même après plusieurs semaines d’absence. La date en haut ouvre le même choix.
 
 Avant la mise à jour, exporter une sauvegarde JSON puis remplacer le HTML au même emplacement et le rouvrir dans le même navigateur. Restaurer le JSON si nécessaire.
+
+## Mise à jour 1.3.0 — Saisie et commandes habituelles
+
+- Réception manuelle de plusieurs produits avec fournisseur, date et numéro de BL communs ; ajout de produits depuis une réception existante.
+- Navigation BL précédent / suivant depuis la fiche client.
+- Détail des clients et des quantités depuis chaque produit du stock, avec accès direct à la ligne à corriger.
+- Sous-totaux des cartons individuels et des groupes en direct, total de ligne et cumuls carton par carton.
+- Reprise des commandes habituelles depuis la dernière semaine archivée avec commande : sélection des produits, contrôle du stock et conservation des lignes actuelles, sans reprendre les anciennes pesées ni créer de doublons.
+
+Avant mise à jour, exporter une sauvegarde JSON, fermer l’application et remplacer le HTML au même emplacement. Les anciennes sauvegardes restent compatibles.
